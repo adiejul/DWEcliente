@@ -14,7 +14,6 @@ const fCuadro = (arColores) =>{
             colorAdivinar.textContent = color})
         contenedor.appendChild(cuadro);
         
-        
     });
     return contenedor;
 

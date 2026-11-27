@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3</title>
+    <style>
+        body {
+            background-color: lightcoral;
+            color: lightpink;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+
+        }
+
+        #form {
+            width: 250px;
+        }
+        li.ok{
+            opacity: 0.2
+        }
+
+        #username {
+            background-color: lightcoral;
+            color: lightpink;
+            border: none;
+            text-align: center;
+            width: 250px;
+            background-color: lightcoral;
+            outline: none;
+        }
+
+        #username::placeholder { color: lightpink; }
+
+        button { 
+            padding: 6px 30px; 
+            border: none; 
+            border-radius: 4px; 
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <form id="form">
+
+        <input type="text" name="username" id="username" placeholder="username">
+        <hr>
+        
+        <ul>
+            <li id="lowercase">1 caracter en minuscula</li>
+            <li id="uppercase">1 caracter en mayuscula</li>
+            <li id="min">minimo 6 caracteres</li>
+        </ul>
+
+        <button type="submit" name="enviar" id="enviar" disabled>enviar</button>
+
+    </form>
+
+
+
+    <script type="module" src="ej3Main.js"></script>
+
+</body>
+
+</html>
