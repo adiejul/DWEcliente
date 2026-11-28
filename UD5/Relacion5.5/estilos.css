@@ -1,0 +1,11 @@
+#principal{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.divReceta{
+    border: 1px solid black;
+    justify-content: justify;
+    padding: 20px;
+}

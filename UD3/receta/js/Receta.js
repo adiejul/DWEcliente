@@ -4,28 +4,33 @@ export default class Receta {
         this.id = id
         this.nombre = nombre
         this.elaboracion = elaboracion
-        this.ingredientes = []
+        this.arIngredientes = []
     }
 
-    // busca ingrediente
-    buscaIngrediente(ingrediente){
-        return this.ingredientes.find( ing => ing.nombre === ingrediente )
+    buscaIngrediente(ingrediente) {
+        return this.arIngredientes.find(ingr => ingr.nombre === ingrediente)
     }
 
-    // hacer add con find por include solo mira referencia no valor
     addIngrediente(ingrediente) {
-        return this.buscaIngrediente(ingrediente) ?  "El ingrediente ya existe" : this.ingredientes.push(ingrediente)
+        if (this.buscaIngrediente(ingrediente.nombre)) {
+            return false
+        }
+        this.arIngredientes.push(ingrediente)
+        return true
     }
 
-    // elimina un ingrediente
-    deleteIngrediente(ingrediente) {
-        
-        let indice = this.ingredientes.indexOf(ingrediente)
-        
+    deleteIngrediente(nombre) {
+        const indice = this.arIngredientes.findIndex(ingr => ingr.nombre === nombre)
+
+        if (indice === -1) {
+            return false
+        }
+        this.arIngredientes.splice(indice, 1)
+        return true
     }
 
     show() {
-        const filas = this.ingredientes.map(ingrediente => `
+        const filas = this.arIngredientes.map(ingrediente => `
             <tr>
                 <td>${ingrediente.nombre}</td>
                 <td>${ingrediente.cantidad}</td>
