@@ -1,11 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ejercicio 3</title>
 </head>
+
 <body>
-    
+    <h2 id="saludo"></h2>
+
+    <p id="parrafo">Lorem ipsum dolor sit amet consectetur adipiscing elit blandit, torquent fames phasellus sociis
+        pellentesque neque magna. </p>
+
+    <form action="" id="config">
+        <label>Color de fondo: </label>
+        <input type="color" name="colorFondo" id="colorFondo" value="#ffffff">
+       
+        <label>Color del párrafo: </label>
+        <input type="color" name="colorParrafo" id="colorParrafo" value="#ffffff">
+        
+        <label>Tamaño de la letra: </label>
+        <input type="number" name="letra" id="letra" min="4" max="40" step="2">
+    </form>
+
+    <br>
+    <button id="cerrar">Cerrar sesión</button>
+
+    <script type="module" src="ej1Main.js"></script>
 </body>
+
 </html>
