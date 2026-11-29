@@ -20,10 +20,6 @@ const vecinas = (posicion) => {
     return resultado;
 };
 
-
-
-
-
 const fComprobar = (arFijo, arPiezas) => {
     for (let i = 0; i < arFijo.length; i++) {
         if (arFijo[i] !== arPiezas[i]) {

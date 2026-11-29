@@ -5,8 +5,6 @@ const arPiezas = [6, 9, 5, 14, 3, 1, 7, 15, 2, 10, 0, 12, 13, 4, 8, 11];
 let terminado = false;
 const LADO = 4;
 
-
-
 const vecinas = (posicion) => {
     const fila = Math.floor(posicion / LADO);
     const columna = posicion % LADO;
@@ -19,10 +17,6 @@ const vecinas = (posicion) => {
 
     return resultado;
 };
-
-
-
-
 
 const fComprobar = (arFijo, arPiezas) => {
     for (let i = 0; i < arFijo.length; i++) {
@@ -46,7 +40,7 @@ const fMueveFicha = (posicion) => {
 
         if (fComprobar(arFijo, arPiezas)) {
             terminado = true;
-            document.getElementById("mensaje").textContent = "¡Enhorabuena, puzle resuelto!";
+            document.getElementById("mensaje").textContent = "Enhorabuena, puzzle resuelto!";
         }
     }
 };
@@ -63,7 +57,7 @@ const dibujaTablero = (arPiezas) => {
             casilla.classList.add("hueco");
         } else {
             const img = document.createElement("img");
-            img.src = "piezas/pieza_" + numero + ".png";
+            img.src = "img/pieza_" + numero + ".png";
             casilla.appendChild(img);
         }
 
