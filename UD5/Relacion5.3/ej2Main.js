@@ -62,10 +62,7 @@ const dibujaTablero = (arPiezas) => {
         if (numero === 0) {
             casilla.classList.add("hueco");
         } else {
-            const imagen = document.createElement("img");
-            imagen.src = "img/pieza_" + numero + ".png";
-            imagen.alt = "Pieza " + numero;
-            casilla.appendChild(imagen);
+            casilla.textContent = numero;
         }
 
         casilla.addEventListener("click", () => fMueveFicha(posicion));
